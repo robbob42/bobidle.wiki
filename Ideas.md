@@ -1,0 +1,31 @@
+
+# Upcoming:
+Inventory Seed
+* produces an inventory with a seed tab
+* also produces a resource tab seed
+Resource Tab Seed
+* produces a resource tab for the inventory
+* also produces a money tab seed
+Money Tab Seed
+* produces a money tab for the inventory
+* also produces a coin seed
+* also produces a market tab seed
+Market Tab Seed
+* produces the market
+* also produces a market tab upgrade seed (v.1)
+Market Tab Upgrade Seed (v.1)
+* produces a sell tab in the market
+* also produces a market tab upgrade seed (v.2)
+Market Tab Upgrade Seed (v.2)
+* produces a buy tab in the market
+* buy tab shows all the seeds you can buy (only a radish in the beginning)
+
+Planting coins is active play (makes more money)
+Planting radishes and then selling them is passive play (each radish worth a lot of $$, but takes a long time to grow
+
+# Completed
+X Refactor counter logic to be gooder
+X Move message box to top – add ‘unselect’ button to message box
+X Handle logic for when a completed seed is clicked
+X Create a seed type for inventory
+	Has to unlock lower half and give a radish seed
