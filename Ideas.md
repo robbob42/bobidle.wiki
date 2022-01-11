@@ -26,6 +26,7 @@ Market Tab Upgrade Seed (v.2)
 * buy tab shows all the seeds you can buy (only a radish in the beginning)
 
 Planting coins is active play (makes more money)
+
 Planting radishes and then selling them is passive play (each radish worth a lot of $$, but takes a long time to grow
 
 Next step after this is to figure out how to automate this.  Automation produces money and plants slowly.  Active play produces money and plants quickly.
@@ -34,7 +35,10 @@ Next step after this is to figure out how to automate this.  Automation produces
 
 # Completed
 X Refactor counter logic to be gooder
+
 X Move message box to top – add ‘unselect’ button to message box
+
 X Handle logic for when a completed seed is clicked
+
 X Create a seed type for inventory
-	Has to unlock lower half and give a radish seed
+* Has to unlock lower half and give a radish seed
