@@ -1,0 +1,1 @@
+* Fix location of counter when garden is bigger than 1x1
