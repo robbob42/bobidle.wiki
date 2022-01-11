@@ -6,7 +6,7 @@ Inventory Seed
 
 Resource Tab Seed
 * produces a resource tab for the inventory
-* also produces a radish seed
+* also produces a radish plant {R}
 * also produces a money tab seed
 
 Money Tab Seed
