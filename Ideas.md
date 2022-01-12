@@ -25,6 +25,8 @@ Planting radishes and then selling them is passive play (each radish worth a lot
 
 Next step after this is to figure out how to automate this.  Automation produces money and plants slowly.  Active play produces money and plants quickly.
 
+The Why: Need to add a display somewhere "You have grown (x)% of all the things".  Modify the game to show which seeds have been grown so far.
+
 ***
 
 # Completed
