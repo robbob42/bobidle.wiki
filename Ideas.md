@@ -31,8 +31,9 @@ The Why: Need to add a display somewhere "You have grown (x)% of all the things"
 ***
 
 # Completed
-Clicking on an item selects it.  Clicking on that same item again deselects it.
+Fix dumb border on button select.
 
+Clicking on an item selects it.  Clicking on that same item again deselects it.
 
 Money Tab Seed
 * produces a money tab for the inventory
