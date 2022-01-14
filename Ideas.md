@@ -1,5 +1,8 @@
 
 # Upcoming:
+Bottom Tabs
+* Refactor bottom tabs: use Material Navigation component.
+
 Market Tab Seed
 * produces the market
 * also produces a market tab upgrade seed (v.1)
