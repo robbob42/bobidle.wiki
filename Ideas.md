@@ -19,6 +19,8 @@ Market Tab Upgrade Seed (v.2)
 
 Every Entity needs a display name for the message box
 
+Need a .favicon
+
 Highlight the selected tab in some way
 
 Clicking on an item selects it.  Clicking on that same item again deselects it.
