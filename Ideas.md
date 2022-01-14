@@ -12,6 +12,8 @@ Market Tab Upgrade Seed (v.2)
 * produces a buy tab in the market
 * buy tab shows all the seeds you can buy (only a radish in the beginning)
 
+Tabs are full width: one tab takes up full space, in the middle.  two tabs full space, middle of each section, etc.
+
 Every Entity needs a display name for the message box
 
 Need a better way to distinguish between entity types in message box (already sending entity type to the message box.  use that?)
