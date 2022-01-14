@@ -18,6 +18,8 @@ Need a better way to distinguish between entity types in message box (already se
 
 Need a .favicon
 
+Have some sort of place where you can see every seed that's been planted so far, and ? placeholders for the undiscovered seeds
+
 Highlight the selected tab in some way
 
 Planting coins is active play (makes more money)
