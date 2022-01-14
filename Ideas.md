@@ -17,6 +17,8 @@ Market Tab Upgrade Seed (v.2)
 * produces a buy tab in the market
 * buy tab shows all the seeds you can buy (only a radish in the beginning)
 
+Every Entity needs a display name for the message box
+
 Highlight the selected tab in some way
 
 Clicking on an item selects it.  Clicking on that same item again deselects it.
