@@ -24,6 +24,10 @@ Have some sort of place where you can see every seed that's been planted so far,
 
 Highlight the selected tab in some way
 
+Breeding Tab? Resource 1 + Resource 2 = Resource 3.  Valid breeding produces a new seed (radish + radish = radish lv.2 seed).  Invalid breeding only produces a combo resource (pear + apple = pearple, but no pearple seed)
+
+Cooking Tab? In the beginning, you can sell advanced food for more money? Later, food can be eaten for upgrades?
+
 Planting coins is active play (makes more money)
 
 Planting radishes and then selling them is passive play (each radish worth a lot of $$, but takes a long time to grow
