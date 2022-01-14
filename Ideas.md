@@ -1,10 +1,5 @@
 
 # Upcoming:
-Money Tab Seed
-* produces a money tab for the inventory
-* also produces a coin seed
-* also produces a market tab seed
-
 Market Tab Seed
 * produces the market
 * also produces a market tab upgrade seed (v.1)
@@ -19,11 +14,11 @@ Market Tab Upgrade Seed (v.2)
 
 Every Entity needs a display name for the message box
 
+Need a better way to distinguish between entity types in message box (already sending entity type to the message box.  use that?)
+
 Need a .favicon
 
 Highlight the selected tab in some way
-
-Clicking on an item selects it.  Clicking on that same item again deselects it.
 
 Planting coins is active play (makes more money)
 
@@ -36,6 +31,14 @@ The Why: Need to add a display somewhere "You have grown (x)% of all the things"
 ***
 
 # Completed
+Clicking on an item selects it.  Clicking on that same item again deselects it.
+
+
+Money Tab Seed
+* produces a money tab for the inventory
+* also produces a coin seed
+* also produces a market tab seed
+
 Inventory Seed
 * produces an inventory with a seed tab
 * also produces a resource tab seed
