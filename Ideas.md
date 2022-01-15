@@ -2,6 +2,8 @@
 # Upcoming:
 Bottom Tabs
 * Refactor bottom tabs: use Material Navigation component.
+* Finish designing: have a header within each content: Inventory/Resources/etc..
+* Move design over to JS Features Class
 
 Market Tab Seed
 * produces the market
