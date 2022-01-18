@@ -1,10 +1,11 @@
 
 # Upcoming:
 Bottom Tabs
-* Refactor bottom tabs: use Material Navigation component.
-* Finish designing: have a header within each content: Inventory/Resources/etc..
-* Move design over to JS Features Class
-* Have the top-half div be just enough size for the garden.  Have the bottom half div stretch to fill in the rest.
+* Put a placeholder under garden that will fill space when counter is not active
+* X Refactor bottom tabs: use Material Navigation component.
+* X Finish designing: have a header within each content: Inventory/Resources/etc..
+* X Move design over to JS Features Class
+* X Have the top-half div be just enough size for the garden.  Have the bottom half div stretch to fill in the rest.
 
 Market Tab Seed
 * produces the market
