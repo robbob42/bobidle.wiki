@@ -1,23 +1,8 @@
 
 # Upcoming:
-Bottom Tabs
-* X Put a placeholder under garden that will fill space when counter is not active
-* X Refactor bottom tabs: use Material Navigation component.
-* X Finish designing: have a header within each content: Inventory/Resources/etc..
-* X Move design over to JS Features Class
-* X Have the top-half div be just enough size for the garden.  Have the bottom half div stretch to fill in the rest.
+Get the Buy icons to work in the Market Buy Tab
 
-Market Tab Seed
-* produces the market
-* also produces a market tab upgrade seed (v.1)
-
-Market Tab Upgrade Seed (v.1)
-* produces a sell tab in the market
-* also produces a market tab upgrade seed (v.2)
-
-Market Tab Upgrade Seed (v.2)
-* produces a buy tab in the market
-* buy tab shows all the seeds you can buy (only a radish in the beginning)
+Get the Sell icons to work in the Market Sell Tab
 
 Every Entity needs a display name for the message box
 
@@ -46,6 +31,26 @@ The Why: Need to add a display somewhere "You have grown (x)% of all the things"
 ***
 
 # Completed
+Market Tab Seed
+* produces the market
+* also produces a market tab upgrade seed (v.1)
+
+Market Tab Upgrade Seed (v.1)
+* produces a sell tab in the market
+* also produces a market tab upgrade seed (v.2)
+
+Market Tab Upgrade Seed (v.2)
+* produces a buy tab in the market
+* buy tab shows all the seeds you can buy (only a radish in the beginning)
+
+
+Bottom Tabs
+* X Put a placeholder under garden that will fill space when counter is not active
+* X Refactor bottom tabs: use Material Navigation component.
+* X Finish designing: have a header within each content: Inventory/Resources/etc..
+* X Move design over to JS Features Class
+* X Have the top-half div be just enough size for the garden.  Have the bottom half div stretch to fill in the rest.
+
 Fix dumb border on button select.
 
 Clicking on an item selects it.  Clicking on that same item again deselects it.
