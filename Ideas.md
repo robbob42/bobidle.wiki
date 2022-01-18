@@ -10,6 +10,8 @@ Message box needs a revamp - not sure, but I don't like it
 
 Need a better way to distinguish between entity types in message box (already sending entity type to the message box.  use that?)
 
+Come up with a way to skip the gameplay and go straight to a section of the game (for testing code)
+
 Need a .favicon
 
 Have some sort of place where you can see every seed that's been planted so far, and ? placeholders for the undiscovered seeds
