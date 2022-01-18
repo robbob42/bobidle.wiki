@@ -1,7 +1,7 @@
 
 # Upcoming:
 Bottom Tabs
-* Put a placeholder under garden that will fill space when counter is not active
+* X Put a placeholder under garden that will fill space when counter is not active
 * X Refactor bottom tabs: use Material Navigation component.
 * X Finish designing: have a header within each content: Inventory/Resources/etc..
 * X Move design over to JS Features Class
