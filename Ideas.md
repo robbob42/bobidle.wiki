@@ -4,6 +4,8 @@ Get the Buy icons to work in the Market Buy Tab
 
 Get the Sell icons to work in the Market Sell Tab
 
+Add a # badge next to menu icons to denote new seeds, resources, etc.
+
 Every Entity needs a display name for the message box
 
 Message box needs a revamp - not sure, but I don't like it
