@@ -1,5 +1,6 @@
 
 # Upcoming:
+When a seed or resource count change, emit a 'change count!', then have update inventory and update resources fire based on that emit
 
 Add a # badge next to menu icons to denote new seeds, resources, etc.  This needs to be a function that updates these numbers if the user isn't on that tab.  Once the user clicks on the tab, the numbers go away.
 
