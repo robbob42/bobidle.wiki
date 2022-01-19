@@ -1,8 +1,5 @@
 
 # Upcoming:
-Get the Buy icons to work in the Market Buy Tab
-
-Get the Sell icons to work in the Market Sell Tab
 
 Add a # badge next to menu icons to denote new seeds, resources, etc.  This needs to be a function that updates these numbers if the user isn't on that tab.  Once the user clicks on the tab, the numbers go away.
 
@@ -35,6 +32,10 @@ The Why: Need to add a display somewhere "You have grown (x)% of all the things"
 ***
 
 # Completed
+Get the Buy icons to work in the Market Buy Tab
+
+Get the Sell icons to work in the Market Sell Tab
+
 Market Tab Seed
 * produces the market
 * also produces a market tab upgrade seed (v.1)
