@@ -1,22 +1,12 @@
 
 # Upcoming:
-When a seed or resource count change, emit a 'change count!', then have update inventory and update resources fire based on that emit
-
 Add a # badge next to menu icons to denote new seeds, resources, etc.  This needs to be a function that updates these numbers if the user isn't on that tab.  Once the user clicks on the tab, the numbers go away.
-
-Every Entity needs a display name for the message box
-
-Message box needs a revamp - not sure, but I don't like it
-
-Need a better way to distinguish between entity types in message box (already sending entity type to the message box.  use that?)
 
 Come up with a way to skip the gameplay and go straight to a section of the game (for testing code)
 
 Need a .favicon
 
 Have some sort of place where you can see every seed that's been planted so far, and ? placeholders for the undiscovered seeds
-
-Highlight the selected tab in some way
 
 Breeding Tab? Resource 1 + Resource 2 = Resource 3.  Valid breeding produces a new seed (radish + radish = radish lv.2 seed).  Invalid breeding only produces a combo resource (pear + apple = pearple, but no pearple seed)
 
@@ -33,6 +23,17 @@ The Why: Need to add a display somewhere "You have grown (x)% of all the things"
 ***
 
 # Completed
+
+Highlight the selected tab in some way
+
+Every Entity needs a display name for the message box
+
+Message box needs a revamp - not sure, but I don't like it
+
+Need a better way to distinguish between entity types in message box (already sending entity type to the message box.  use that?)
+
+When a seed or resource count change, emit a 'change count!', then have update inventory and update resources fire based on that emit
+
 Get the Buy icons to work in the Market Buy Tab
 
 Get the Sell icons to work in the Market Sell Tab
